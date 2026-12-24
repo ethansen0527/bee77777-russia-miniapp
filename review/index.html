@@ -1,1 +1,30 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bee77777 Review Packs</title><body style="font-family:sans-serif;background:#14101f;color:#fff;padding:24px"><h1>Bee77777 成品包审核</h1><p><a style="color:#ffd166" href="uae/">阿联酋 49帖</a></p><p><a style="color:#ffd166" href="koko/">KOKO六国 84帖</a></p><p><a style="color:#ffd166" href="latam/">秘鲁/智利 28帖</a></p><p><a style="color:#ffd166" href="turkey/">土耳其 14帖</a></p></body>
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bee77777 Review Packs</title><body style="font-family:sans-serif;background:#14101f;color:#fff;padding:24px"><h1>Bee77777 成品包审核</h1><p><a style="color:#ffd166" href="uae/">阿联酋 49帖</a></p><p><a style="color:#ffd166" href="koko/">KOKO六国 84帖</a></p><p><a style="color:#ffd166" href="latam/">秘鲁/智利 28帖</a></p><p><a style="color:#ffd166" href="turkey/">土耳其 14帖</a></p><!--P0-ANNOTATION--><script>
+(function(){
+var FORM="https://docs.google.com/forms/d/e/1FAIpQLSehLvx0LKcZ7DTJWMAuDlC-Aau3JLuAseqxuoMYLeK7v4j50A/viewform";
+var E={pack:"entry.567311451",post:"entry.318142694",verdict:"entry.917008243"};
+var PACKS={uae:"阿联酋 uae",koko:"KOKO六国 koko",latam:"南美 latam",turkey:"土耳其 turkey"};
+var seg=location.pathname.split("/").filter(Boolean);
+var pack="";for(var i=0;i<seg.length;i++){if(PACKS[seg[i]])pack=PACKS[seg[i]];}
+function url(post,verdict){var q=["usp=pp_url"];if(pack)q.push(E.pack+"="+encodeURIComponent(pack));
+if(post)q.push(E.post+"="+encodeURIComponent(post));if(verdict)q.push(E.verdict+"="+encodeURIComponent(verdict));
+return FORM+"?"+q.join("&");}
+var css="display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;";
+var bar=document.createElement("div");
+bar.style.cssText="background:#ffd76a;color:#241047;border-radius:14px;padding:14px 16px;margin:14px auto;max-width:1180px;font-size:15px;line-height:1.7";
+bar.innerHTML="<b>负责人批注（新）：</b>逐帖点每张卡片下方的「通过此帖 / 需改批注」提交（包和帖号已自动带入，只选负责人+写批注）；整包意见点右下角按钮。一帖一条，可多次提交，Muse 自动回收汇总，不用在 TG 逐条对。 <a target='_blank' rel='noopener' style='color:#7a2ea0;font-weight:800' href='"+url("整包","")+"'>打开批注表</a>";
+document.body.insertBefore(bar,document.body.firstChild);
+var fab=document.createElement("a");fab.href=url("整包","");fab.target="_blank";fab.rel="noopener";
+fab.textContent="✎ 批注 / 通过";
+fab.style.cssText=css+"position:fixed;right:14px;bottom:16px;z-index:999;background:#ffd76a;color:#241047;box-shadow:0 4px 18px rgba(0,0,0,.45)";
+document.body.appendChild(fab);
+document.querySelectorAll("article.card").forEach(function(card){
+var pid=card.querySelector(".pid,.num");var h=card.querySelector("h2");
+var label=((pid?pid.textContent.trim():"")+" "+(h?h.textContent.trim():"")).replace(/\s+/g," ").slice(0,60).trim()||card.id||"";
+var row=document.createElement("div");
+row.style.cssText="display:flex;gap:10px;flex-wrap:wrap;padding:14px 16px;border-top:1px dashed #8f7cb8";
+row.innerHTML="<a target='_blank' rel='noopener' style='"+css+"background:#3ddc97;color:#0b2e1f' href='"+url(label,"通过")+"'>✓ 通过此帖</a>"
++"<a target='_blank' rel='noopener' style='"+css+"background:#ff7a7a;color:#3d0a0a' href='"+url(label,"需改")+"'>✎ 需改批注</a>"
++"<span style='align-self:center;font-size:13px;opacity:.75'>"+label+"</span>";
+card.appendChild(row);});
+})();
+</script><!--/P0-ANNOTATION--></body>
